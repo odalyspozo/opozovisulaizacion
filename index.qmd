@@ -1,0 +1,35 @@
+---
+title: "Análisis de Deserción Estudiantil"
+---
+
+# Contexto del problema
+
+La deserción estudiantil es un problema relevante en la educación superior, ya que afecta la permanencia y culminación de los estudios.
+
+# Problema
+
+Muchos estudiantes abandonan sus estudios debido a factores académicos como bajo rendimiento o alta inasistencia.
+
+# Motivación
+
+Analizar estos factores permite tomar decisiones informadas para mejorar la retención estudiantil.
+
+# Preguntas analíticas
+
+- ¿Cómo influye la nota final en la deserción?
+- ¿Cómo influyen las faltas?
+- ¿Cuál es la proporción de deserción?
+
+# Dataset
+
+El dataset contiene información académica como:
+
+- Nota final
+- Faltas
+- Estado de aprobación
+- Retiro
+
+# Enlaces
+
+- [Limpieza de datos](data_cleaning.qmd)
+- [Visualizaciones](visualizations.qmd)
